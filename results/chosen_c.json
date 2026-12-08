@@ -1,0 +1,12 @@
+{
+  "sentiment/word": 1.0,
+  "sentiment/char": 1.0,
+  "emotion/word": 10.0,
+  "emotion/char": 10.0,
+  "irony/word": 0.1,
+  "irony/char": 1.0,
+  "offensive/word": 10.0,
+  "offensive/char": 1.0,
+  "hate/word": 3.0,
+  "hate/char": 0.3
+}

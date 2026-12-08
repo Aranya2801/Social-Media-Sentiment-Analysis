@@ -1,0 +1,108 @@
+model,condition,n_human,seed,macro_f1,accuracy
+word,distant only,0,0,0.5366,0.5366
+word,human,100,0,0.4806,0.4938
+word,human + distant,100,0,0.5412,0.5412
+word,human,100,1,0.4638,0.4783
+word,human + distant,100,1,0.5356,0.5357
+word,human,100,2,0.4456,0.4703
+word,human + distant,100,2,0.5401,0.5401
+word,human,100,3,0.5529,0.5536
+word,human + distant,100,3,0.5472,0.5472
+word,human,100,4,0.4749,0.4879
+word,human + distant,100,4,0.5410,0.5410
+word,human,300,0,0.5607,0.5612
+word,human + distant,300,0,0.5353,0.5355
+word,human,300,1,0.6012,0.6012
+word,human + distant,300,1,0.5499,0.5499
+word,human,300,2,0.5815,0.5818
+word,human + distant,300,2,0.5403,0.5404
+word,human,300,3,0.6102,0.6119
+word,human + distant,300,3,0.5421,0.5421
+word,human,300,4,0.5665,0.5674
+word,human + distant,300,4,0.5462,0.5462
+word,human,1000,0,0.6646,0.6655
+word,human + distant,1000,0,0.5546,0.5548
+word,human,1000,1,0.6728,0.6756
+word,human + distant,1000,1,0.5706,0.5707
+word,human,1000,2,0.6886,0.6937
+word,human + distant,1000,2,0.5611,0.5611
+word,human,1000,3,0.7034,0.7079
+word,human + distant,1000,3,0.5683,0.5683
+word,human,1000,4,0.6919,0.6980
+word,human + distant,1000,4,0.5620,0.5620
+word,human,3000,0,0.7540,0.7613
+word,human + distant,3000,0,0.6197,0.6211
+word,human,3000,1,0.7456,0.7533
+word,human + distant,3000,1,0.6313,0.6329
+word,human,3000,2,0.7466,0.7541
+word,human + distant,3000,2,0.6234,0.6245
+word,human,3000,3,0.7549,0.7615
+word,human + distant,3000,3,0.6214,0.6228
+word,human,3000,4,0.7625,0.7736
+word,human + distant,3000,4,0.6349,0.6376
+word,human,10000,0,0.7949,0.8053
+word,human + distant,10000,0,0.7214,0.7312
+word,human,10000,1,0.7995,0.8095
+word,human + distant,10000,1,0.7265,0.7367
+word,human,10000,2,0.8024,0.8124
+word,human + distant,10000,2,0.7289,0.7388
+word,human,10000,3,0.8019,0.8120
+word,human + distant,10000,3,0.7339,0.7440
+word,human,10000,4,0.8007,0.8116
+word,human + distant,10000,4,0.7295,0.7407
+word,human,24942,0,0.8279,0.8391
+word,human + distant,24942,0,0.7835,0.8001
+char,distant only,0,0,0.6016,0.6037
+char,human,100,0,0.5130,0.5220
+char,human + distant,100,0,0.6063,0.6080
+char,human,100,1,0.3619,0.4164
+char,human + distant,100,1,0.5932,0.5941
+char,human,100,2,0.4357,0.4640
+char,human + distant,100,2,0.6050,0.6072
+char,human,100,3,0.5370,0.5439
+char,human + distant,100,3,0.6102,0.6126
+char,human,100,4,0.4338,0.4640
+char,human + distant,100,4,0.6032,0.6047
+char,human,300,0,0.5486,0.5530
+char,human + distant,300,0,0.6029,0.6041
+char,human,300,1,0.5953,0.5956
+char,human + distant,300,1,0.6124,0.6140
+char,human,300,2,0.6291,0.6293
+char,human + distant,300,2,0.6111,0.6127
+char,human,300,3,0.6039,0.6041
+char,human + distant,300,3,0.6088,0.6104
+char,human,300,4,0.6246,0.6247
+char,human + distant,300,4,0.6089,0.6105
+char,human,1000,0,0.6942,0.6977
+char,human + distant,1000,0,0.6214,0.6225
+char,human,1000,1,0.7066,0.7121
+char,human + distant,1000,1,0.6393,0.6416
+char,human,1000,2,0.7285,0.7399
+char,human + distant,1000,2,0.6419,0.6453
+char,human,1000,3,0.7279,0.7363
+char,human + distant,1000,3,0.6375,0.6395
+char,human,1000,4,0.7354,0.7435
+char,human + distant,1000,4,0.6396,0.6416
+char,human,3000,0,0.7785,0.7893
+char,human + distant,3000,0,0.6992,0.7055
+char,human,3000,1,0.7791,0.7920
+char,human + distant,3000,1,0.7039,0.7118
+char,human,3000,2,0.7808,0.7934
+char,human + distant,3000,2,0.6954,0.7022
+char,human,3000,3,0.7774,0.7900
+char,human + distant,3000,3,0.7032,0.7096
+char,human,3000,4,0.7839,0.7991
+char,human + distant,3000,4,0.7144,0.7227
+char,human,10000,0,0.8135,0.8276
+char,human + distant,10000,0,0.7823,0.7993
+char,human,10000,1,0.8191,0.8331
+char,human + distant,10000,1,0.7830,0.7999
+char,human,10000,2,0.8225,0.8358
+char,human + distant,10000,2,0.7846,0.8002
+char,human,10000,3,0.8135,0.8270
+char,human + distant,10000,3,0.7838,0.8002
+char,human,10000,4,0.8226,0.8366
+char,human + distant,10000,4,0.7806,0.7982
+char,human,24942,0,0.8397,0.8533
+char,human + distant,24942,0,0.8052,0.8267
+vader,no training,0,0,0.7043,0.7043
